@@ -1,6 +1,6 @@
 PrivatePolicy
 
- VPN+("us", "we", or "our") operates the VPN+ mobile application (hereinafter referred to as the "Service").
+ Trellonet("us", "we", or "our") operates the Trellonet mobile application (hereinafter referred to as the "Service").
 
 This page informs you of our policies regarding the collection, use and disclosure of personal data when you use our Service and the choices you have associated with that data.
 
@@ -8,7 +8,7 @@ We use your data to provide and improve the Service. By using the Service, you a
 
 1.Definitions
 Service
-Service is the VPN+ mobile application operated by VPN+
+Service is the Trellonet mobile application operated by Trellonet
 
 Personal Data
 Personal Data means data about a living individual who can be identified from those data (or from those and other information either in our possession or likely to come into our possession).
@@ -44,7 +44,7 @@ Preference Cookies. We use Preference Cookies to remember your preferences and v
 Security Cookies. We use Security Cookies for security purposes.
 
 3.Use of Data
-VPN+ uses the collected data for various purposes:
+Trellonet uses the collected data for various purposes:
 
 To provide and maintain our Service
 To notify you about changes to our Service
@@ -95,4 +95,3 @@ You are advised to review this Privacy Policy periodically for any changes. Chan
 If you have any questions about this Privacy Policy or other functions, please contact us:
 
 Email: au1rxx@gmail.com
-
