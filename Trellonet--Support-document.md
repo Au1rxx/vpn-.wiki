@@ -1,4 +1,4 @@
-# common problem# 
+# Common problem # 
 1. The account cannot be connected
     * Please make sure your network is normal
     * Please confirm that the configuration is correct, please see: https://vpnoffer.github.io/ss.html
